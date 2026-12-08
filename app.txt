@@ -3,3 +3,4 @@ Sistema de Cadastro de Clientes
 Funcionalidades:
 - Cadastro de Clientes
 - Listagem de Clientes
+- Cadastro de Produtos
